@@ -1,5 +1,8 @@
 # End-to-End Automated MLOps Pipeline for Real-Time Fraud Detection 🏭
 
+> **2025 Portfolio Project (Reference Architecture):**  
+> Production-style MLOps demonstration built on a 6.3M-row fraud dataset (PySpark, MLflow, DVC/S3, GitHub Actions OIDC, local Minikube, Kafka PoC, Evidently/Prometheus/Grafana). AWS remote resources were retired after the 12-month Free Tier window; complete code, CI/CD workflows, and monitoring screenshots remain preserved below.
+
 [![CI/CD Pipeline](https://github.com/amirulhazym/mlops-automated-pipeline/actions/workflows/ci_pipeline.yml/badge.svg)](https://github.com/amirulhazym/mlops-automated-pipeline/actions)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python)](https://www.python.org/downloads/release/python-3110/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
